@@ -1,6 +1,6 @@
 # Datasheet Agent — Architecture Documentation
 
-**Application:** Datasheet Agent · **Version:** 1.0.0
+**Application:** Datasheet Agent
 **Type:** Offline desktop application (Windows), self-contained, no paid APIs, no account.
 
 This document describes how the application is built, how data flows through it, the
